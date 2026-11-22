@@ -150,7 +150,7 @@ export const projects: Project[] = [
     tech: ["React", "TypeScript", "Vite", "CSS"],
     year: "2026",
     github: "https://github.com/nonoyj/M-Gear-Iloilo",
-    live: "https://it314-final-delacruz.netlify.app/",
+    live: "https://m-gear-iloilo.vercel.app/",
     logo: "/projects/mgear.png",
   },
   {
